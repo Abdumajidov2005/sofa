@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav{
+    background-color: black;
+}
+nav .container{
+padding: 10px;
+display: flex;
+gap: 50px;
+align-items: center;
+} 
+nav .container .icon{
+    display: flex;
+    /* border: 2px solid red; */
+    margin-left: 70px;
+    width: 270px;
+}
+
+nav .container img{
+    margin-right: 87px;
+}
+
+ul{
+    list-style: none;
+}
+nav .links{
+    display: flex;
+    width: 540px;
+    /* border: 2px solid white; */
+    justify-content: space-between;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+main{
+    padding: 75px;
+}
+main section .container .picture{
+    display: flex;
+    flex-wrap: wrap;
+    width: 700px;
+    justify-content: space-between;
+} 
+ .container .picture .picture_big{
+    width: 100%;
+    padding-bottom: 30px;
+}
+section .container h5{
+    padding-bottom: 40px;
+}
+.container .picture img{
+    width: 150px;
+}
+
+section .container{
+    display: flex;
+    gap: 50px;
+}
+main section .container .about{
+    width: 700px;
+    padding-top: 58px;
+    
+}
+section .container .about .value{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    border-bottom: 1px solid #999999;
+    padding-bottom: 20px;
+}
+section .container .about .value h3{
+    color: #842C68;
+    font-size: 20px;
+}
+section .container .about .value p{
+    font-size: 14px;
+    color: black;
+}
+
+.aloqa{
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    font-size: 14px;
+    align-items: center;
+}
+.aloqa h3 button{
+    padding: 4px 20px;
+}
+
+.about .malumot{
+    padding-bottom: 20px;
+    border-bottom: 1px solid #999999;
+}
+
+
+
+
+footer{
+    background-color: black ;
+    padding: 50px;
+}
+footer .footer_pastki{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+
+
